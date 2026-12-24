@@ -75,7 +75,10 @@
     ]
   },
   "overrides": {
-    "@web3modal/ui": "4.2.1"
+    "@web3modal/ui": "4.2.1",
+    "@0xsquid/react-hooks": {
+      "ethers": "6.17.0"
+    }
   },
   "browserslist": [
     ">0.2%",
